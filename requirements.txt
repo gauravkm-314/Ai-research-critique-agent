@@ -1,0 +1,38 @@
+# ==========================================
+# Multi-Agent Research System
+# Python dependencies
+# ==========================================
+
+# Core LangChain framework and LCEL Runnables
+langchain
+langchain-core
+langchain-community
+
+# Agent orchestration and multi-agent workflows
+langgraph
+
+# LLM provider integrations
+langchain-openai
+langchain-google-genai
+
+
+# Tavily web search tool
+langchain-tavily
+tavily-python
+
+# Web scraping and HTML parsing
+beautifulsoup4
+requests
+lxml
+
+# Streamlit user interface
+streamlit
+
+# Environment variables and configuration
+python-dotenv
+
+# Data validation and structured outputs
+pydantic
+
+# Optional: useful for asynchronous HTTP requests and API integrations
+httpx
